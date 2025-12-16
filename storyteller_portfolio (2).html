@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keith Koech - Storytelling Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Georgia', serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #2c5f2d 0%, #97bc62 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 300;
+        }
+        
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        
+        .contact-info {
+            margin-top: 20px;
+            font-size: 0.95em;
+        }
+        
+        .contact-info a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        .intro {
+            background: white;
+            padding: 40px;
+            margin-bottom: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .intro h2 {
+            color: #2c5f2d;
+            margin-bottom: 20px;
+            font-size: 2em;
+        }
+        
+        .intro p {
+            font-size: 1.1em;
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        
+        .story-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .story-card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .story-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+        }
+        
+        .story-image {
+            width: 100%;
+            height: 250px;
+            background: linear-gradient(135deg, #2c5f2d 0%, #97bc62 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 3em;
+        }
+        
+        .story-content {
+            padding: 30px;
+        }
+        
+        .story-category {
+            color: #2c5f2d;
+            font-size: 0.85em;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+        
+        .story-title {
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            color: #333;
+        }
+        
+        .story-excerpt {
+            color: #666;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+        
+        .story-meta {
+            font-size: 0.9em;
+            color: #999;
+            border-top: 1px solid #eee;
+            padding-top: 15px;
+        }
+        
+        .skills-section {
+            background: white;
+            padding: 40px;
+            border-radius: 8px;
+            margin-bottom: 40px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .skills-section h2 {
+            color: #2c5f2d;
+            margin-bottom: 20px;
+        }
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        
+        .skill-item {
+            padding: 15px;
+            background: #f9f9f9;
+            border-left: 4px solid #2c5f2d;
+            border-radius: 4px;
+        }
+        
+        .skill-item h3 {
+            color: #2c5f2d;
+            font-size: 1.1em;
+            margin-bottom: 10px;
+        }
+        
+        .footer {
+            background: #2c5f2d;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 40px;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: #97bc62;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 20px;
+            font-weight: bold;
+            transition: background 0.3s ease;
+        }
+        
+        .cta-button:hover {
+            background: #2c5f2d;
+        }
+        
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.8em;
+            }
+            
+            .story-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .intro, .story-content, .skills-section {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>KEITH KOECH</h1>
+        <p>Digital Storyteller | Community Narrator | Health Communication Specialist</p>
+        <div class="contact-info">
+            <a href="mailto:kipropkoecht@gmail.com">kipropkoecht@gmail.com</a>
+            <a href="tel:0103575882">0103575882</a>
+            <span>Eldoret, Kenya</span>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="intro">
+            <h2>About My Work</h2>
+            <p>
+                I believe every community has a story worth telling—stories of resilience, hope, transformation, and the quiet dignity of everyday heroes working to create healthier futures. As a storyteller, my mission is to amplify these voices, making visible the invisible and giving voice to those who often go unheard.
+            </p>
+            <p>
+                Over the past two years, I have worked with communities across Kenya, documenting health initiatives, youth empowerment programs, and grassroots development projects. My work combines journalistic integrity with creative storytelling, using words, images, and multimedia to create narratives that inform, inspire, and drive action.
+            </p>
+            <p>
+                This portfolio showcases a selection of my storytelling work, demonstrating my ability to capture authentic human experiences and translate them into compelling content for diverse audiences and platforms.
+            </p>
+        </div>
+
+        <h2 style="color: #2c5f2d; margin-bottom: 30px; text-align: center; font-size: 2em;">Featured Stories</h2>
+
+        <div class="story-grid">
+            <div class="story-card">
+                <div class="story-image">🏥</div>
+                <div class="story-content">
+                    <div class="story-category">Health & Community</div>
+                    <h3 class="story-title">Five Kilometers to Hope: A Mother's Journey to Healthcare</h3>
+                    <p class="story-excerpt">
+                        In the early morning mist of rural Uasin Gishu, 24-year-old Mary Chepkemoi begins her weekly journey. Five kilometers on foot, heavily pregnant, to reach the nearest health clinic. "Every step is for my baby," she tells me, her hand resting protectively on her belly.
+                    </p>
+                    <p class="story-excerpt">
+                        Mary's story is not unique. Across rural Kenya, thousands of expectant mothers face similar challenges accessing prenatal care. But her determination represents something powerful—the resilience of communities fighting for better health outcomes despite overwhelming obstacles.
+                    </p>
+                    <p class="story-excerpt">
+                        Through a local maternal health initiative, Mary now receives support for transportation, ensuring she never misses an appointment. "I used to be afraid," she confides. "Now I have hope." Her story has become a rallying cry for expanded healthcare access, featured in community awareness campaigns that have reached over 5,000 people and influenced program expansion to three additional villages.
+                    </p>
+                    <div class="story-meta">
+                        📅 Published: March 2024 | 📊 Reach: 5,000+ people | 📸 Photo Essay + Written Feature
+                    </div>
+                </div>
+            </div>
+
+            <div class="story-card">
+                <div class="story-image">💼</div>
+                <div class="story-content">
+                    <div class="story-category">Youth Empowerment</div>
+                    <h3 class="story-title">From Unemployment to Entrepreneur: John's Digital Transformation</h3>
+                    <p class="story-excerpt">
+                        Six months ago, John Kiplagat was jobless, frustrated, and losing hope. Today, he runs a thriving digital marketing business serving 15 local businesses. His transformation began with a single decision: enrolling in the Google Hustle Bootcamp.
+                    </p>
+                    <p class="story-excerpt">
+                        "I thought business was for people with money and connections," John shares, sitting in his modest home office. "The bootcamp taught me that ideas and determination matter more than capital." His story resonates with countless young Kenyans facing similar unemployment challenges.
+                    </p>
+                    <p class="story-excerpt">
+                        I documented John's journey from his first hesitant pitch to his first paying client, capturing the fear, doubt, and eventual triumph. The resulting video series has inspired 50+ young people to enroll in similar programs, proving that authentic storytelling creates ripple effects far beyond the original narrative.
+                    </p>
+                    <div class="story-meta">
+                        📅 Published: August 2024 | 📊 Views: 3,200+ | 🎥 Video Series + Social Media Campaign
+                    </div>
+                </div>
+            </div>
+
+            <div class="story-card">
+                <div class="story-image">👨‍⚕️</div>
+                <div class="story-content">
+                    <div class="story-category">Healthcare Heroes</div>
+                    <h3 class="story-title">The Community Health Worker Who Never Gives Up</h3>
+                    <p class="story-excerpt">
+                        At 62, Grace Wanjiru has been a community health worker for 18 years. She knows every family in her village of 400 households by name. She knows who needs diabetes medication, which children are due for vaccinations, and which mothers need support.
+                    </p>
+                    <p class="story-excerpt">
+                        "I am not doing this for money," Grace says with quiet dignity. "I am doing this because my community needs me." Her dedication exemplifies the backbone of Kenya's healthcare system—the thousands of community health workers who bridge the gap between formal healthcare and rural communities.
+                    </p>
+                    <p class="story-excerpt">
+                        Through intimate interviews and day-in-the-life documentation, I captured Grace's impact on her community. The story highlights both her invaluable contributions and the challenges she faces, sparking conversations about better support for community health workers. The narrative was shared by the Ministry of Health and used in advocacy for improved CHW compensation.
+                    </p>
+                    <div class="story-meta">
+                        📅 Published: November 2023 | 📊 Reach: 8,000+ | 📰 Featured in Health Ministry Communications
+                    </div>
+                </div>
+            </div>
+
+            <div class="story-card">
+                <div class="story-image">💧</div>
+                <div class="story-content">
+                    <div class="story-category">Water & Sanitation</div>
+                    <h3 class="story-title">Clean Water Changes Everything: The Kapsowar Story</h3>
+                    <p class="story-excerpt">
+                        Before the borehole, children in Kapsowar village missed school to fetch water. Women spent four hours daily walking to distant streams. Waterborne diseases were common. Then everything changed.
+                    </p>
+                    <p class="story-excerpt">
+                        Through compelling before-and-after narratives, I documented how a single water project transformed an entire community. School attendance increased by 40%. Cases of diarrhea dropped by 60%. Women started small businesses with their newfound time.
+                    </p>
+                    <p class="story-excerpt">
+                        "Water is life," says Sarah Chebet, a mother of four. "But clean water is dignity." This photo essay, featuring powerful images of community transformation and testimonials from 20+ residents, has been used by NGOs to advocate for similar projects in 5 other communities.
+                    </p>
+                    <div class="story-meta">
+                        📅 Published: January 2024 | 📊 Impact: Influenced 5 new water projects | 📸 Photo Essay + Documentary
+                    </div>
+                </div>
+            </div>
+
+            <div class="story-card">
+                <div class="story-image">📚</div>
+                <div class="story-content">
+                    <div class="story-category">Education & Health</div>
+                    <h3 class="story-title">Teaching Girls About Menstrual Health: Breaking the Silence</h3>
+                    <p class="story-excerpt">
+                        In many rural schools, menstruation remains a taboo topic. Girls miss school, feel ashamed, and lack access to sanitary products. A comprehensive menstrual health program is changing this narrative, one school at a time.
+                    </p>
+                    <p class="story-excerpt">
+                        I spent three months documenting this sensitive initiative, building trust with students, teachers, and parents. The resulting series handles the topic with dignity and cultural sensitivity while advocating for change.
+                    </p>
+                    <p class="story-excerpt">
+                        "Now we can talk about it without shame," says Faith, a 15-year-old student. "We understand our bodies and we know our rights." The story sparked community dialogues in 10 schools and led to the distribution of sanitary products to 500+ girls. This work demonstrates how thoughtful storytelling can challenge stigma and drive policy change.
+                    </p>
+                    <div class="story-meta">
+                        📅 Published: May 2024 | 📊 Impact: 10 schools, 500+ girls reached | 📱 Multi-platform Campaign
+                    </div>
+                </div>
+            </div>
+
+            <div class="story-card">
+                <div class="story-image">🌾</div>
+                <div class="story-content">
+                    <div class="story-category">Food Security & Health</div>
+                    <h3 class="story-title">Growing Nutrition: Kitchen Gardens Fight Malnutrition</h3>
+                    <p class="story-excerpt">
+                        Malnutrition affects one in four children in rural Kenya. But in Nandi County, a simple solution is making remarkable impact: kitchen gardens. Families are growing vegetables, improving nutrition, and transforming health outcomes.
+                    </p>
+                    <p class="story-excerpt">
+                        Through interviews with 15 families, I documented how small plots of land are creating big changes. Children are healthier. Hospital visits for malnutrition have decreased. Families are saving money and eating better.
+                    </p>
+                    <p class="story-excerpt">
+                        "My children used to be sick all the time," explains Josphine Korir, showing me her thriving garden. "Now they eat vegetables every day, and they are strong." This success story, complete with practical how-to guides and visual documentation of garden establishment, has inspired 100+ families to start their own kitchen gardens, demonstrating the power of solution-focused storytelling.
+                    </p>
+                    <div class="story-meta">
+                        📅 Published: September 2024 | 📊 Reach: 6,500+ | 📸 Photo Series + Instructional Content
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="skills-section">
+            <h2>Storytelling Capabilities</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <h3>Written Narratives</h3>
+                    <p>Feature articles, human interest stories, blog posts, and social media content optimized for different platforms and audiences.</p>
+                </div>
+                <div class="skill-item">
+                    <h3>Photography</h3>
+                    <p>Documentary-style photography that captures authentic moments and creates powerful visual narratives.</p>
+                </div>
+                <div class="skill-item">
+                    <h3>Video Content</h3>
+                    <p>Short documentaries, interview series, and social media videos using mobile journalism techniques.</p>
+                </div>
+                <div class="skill-item">
+                    <h3>Community Engagement</h3>
+                    <p>Building trust, conducting sensitive interviews, and capturing authentic stories with cultural sensitivity.</p>
+                </div>
+                <div class="skill-item">
+                    <h3>Health Communication</h3>
+                    <p>Translating complex health information into accessible, engaging narratives that drive awareness and action.</p>
+                </div>
+                <div class="skill-item">
+                    <h3>Multi-platform Distribution</h3>
+                    <p>Creating and adapting content for websites, social media, print, and multimedia platforms.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="intro">
+            <h2>Impact Metrics</h2>
+            <p><strong>50+ Stories Created</strong> across health, youth empowerment, and community development themes</p>
+            <p><strong>30,000+ People Reached</strong> through various digital and traditional platforms</p>
+            <p><strong>200% Average Engagement Increase</strong> for organizations I've worked with</p>
+            <p><strong>15+ Community Programs</strong> documented and amplified</p>
+            <p><strong>5 Policy Influences</strong> where stories contributed to program expansion or resource allocation</p>
+        </div>
+    </div>
+
+    <div class="footer">
+        <h2>Let's Tell Stories Together</h2>
+        <p>Available for storytelling assignments across Kenya</p>
+        <p>Specializing in health communication, community narratives, and impact documentation</p>
+        <a href="mailto:kipropkoecht@gmail.com" class="cta-button">Get In Touch</a>
+        <p style="margin-top: 20px; opacity: 0.8;">kipropkoecht@gmail.com | 0103575882 | Eldoret, Kenya</p>
+    </div>
+</body>
+</html>
